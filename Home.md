@@ -5,4 +5,4 @@ If you wish to cite the OncoOrigin software, please use the following reference:
 Project team:
 - Petar Brlek, MD
 - Luka Bulić
-- Prof. Dragan Primorac, MD, PhD (supervisor)
+- Prof. Dragan Primorac, MD, PhD (project manager)
