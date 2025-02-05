@@ -3,6 +3,6 @@ OncoOrigin is an integrative genetics-based AI tool intended for primary cancer 
 If you wish to cite the OncoOrigin software, please use the following reference:
 
 Project team:
-- Petar Brlek, MD
-- Luka Bulić
-- Prof. Dragan Primorac, MD, PhD (project manager)
+- Petar Brlek, MD (Data curation)
+- Luka Bulić (ML/UI development)
+- Prof. Dragan Primorac, MD, PhD (Project management)
