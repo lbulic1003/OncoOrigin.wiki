@@ -6,5 +6,5 @@ Brlek P, Bulić L, Shah N, Shah P, Primorac D. In Silico Validation of OncoOrigi
 
 Project team:
 - Petar Brlek, MD (Data curation)
-- Luka Bulić (ML/UI development)
+- Luka Bulić, MD, BScComp (ML/UI development)
 - Prof. Dragan Primorac, MD, PhD (Project management)
