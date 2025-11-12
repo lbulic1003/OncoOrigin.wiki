@@ -5,6 +5,6 @@ If you wish to cite the OncoOrigin software, please use the following reference:
 Brlek P, Bulić L, Shah N, Shah P, Primorac D. In Silico Validation of OncoOrigin: An Integrative AI Tool for Primary Cancer Site Prediction with Graphical User Interface to Facilitate Clinical Application. Int J Mol Sci. 2025;26(6):2568. doi:10.3390/ijms26062568
 
 Project team:
-- Petar Brlek, MD (Data curation)
-- Luka Bulić, MD, BScComp (ML/UI development)
-- Prof. Dragan Primorac, MD, PhD (Project management)
+- Dr. Petar Brlek, MD (Data curation)
+- Dr. Luka Bulić, MD, BScComp (ML/UI development)
+- Prof. Dr. Dragan Primorac, MD, PhD (Project management)
